@@ -289,6 +289,7 @@ void MenuLocacao()
                 try
                 {
                     locacaoController.AdicionarLocacao(locacao, emailsFuncionarios);
+                    Console.WriteLine("Locação registrada com sucesso!");
                 }
                 catch (Exception ex)
                 {
@@ -304,6 +305,7 @@ void MenuLocacao()
                 try
                 {
                     locacaoFuncionarioController.AdicionarLocacaoFuncionario(locacaoID, funcionarioID);
+                    Console.WriteLine("Funcionário associado à locação com sucesso!");
                 }
                 catch (Exception ex)
                 {
@@ -441,6 +443,7 @@ void MenuVeiculo()
                 try
                 {
                     categoriaController.AdicionarCategoria(categoria);
+                    Console.WriteLine("Categoria cadastrada com sucesso!");
                 }
                 catch (Exception ex)
                 {
@@ -464,6 +467,7 @@ void MenuVeiculo()
                 try
                 {
                     categoriaController.UpdateCategoria(categoriaIdAtualizada, nomeAtualizada, descricaoAtualizada);
+                    Console.WriteLine("Categoria atualizada com sucesso!");
                 }
                 catch (Exception ex)
                 {
@@ -476,6 +480,7 @@ void MenuVeiculo()
                 try
                 {
                     categoriaController.DeleteCategoria(categoriaIdDeletado);
+                    Console.WriteLine("Categoria deletada com sucesso!");
                 }
                 catch (Exception ex)
                 {
@@ -499,6 +504,7 @@ void MenuVeiculo()
                 {
                     var veiculo = new Veiculo(categoriaId, placa, marca, modelo, ano, eStatus);
                     veiculoController.AdicionarVeiculo(veiculo);
+                    Console.WriteLine("Veículo cadastrado com sucesso!");
                 }
                 catch (Exception ex)
                 {
